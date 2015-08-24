@@ -45,4 +45,14 @@ In this course you will learn about:
 3. Exercises
 4. Exercises for Zoombies
 
-* [fernandodev](https://github.com/fernandodev/)
+## References
+
+(╯°□°）╯︵ ┻━┻)
+
+- [fernandodev](https://github.com/fernandodev/)
+- [Android Guides](https://github.com/codepath/android_guides)
+- [Android Guidelines](https://github.com/ribot/android-guidelines)
+- [Android Best Practices](https://github.com/futurice/android-best-practices)
+- [Coding Style](https://source.android.com/source/code-style.htm)
+- [Android Arsenal](http://android-arsenal.com)
+- [Dashboard OS Version](https://developer.android.com/about/dashboards/index.html)
