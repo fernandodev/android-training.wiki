@@ -115,6 +115,16 @@ It's a good practice to ignore **IDE dirs and files** and everything that can be
 * Because of this. `gradle.properties must be ignored`.
  
 ## Main references for studying guidelines, tutorials and more
+
+- [Android Guides](https://github.com/codepath/android_guides)
+- [Android Guidelines](https://github.com/ribot/android-guidelines)
+- [Android Best Practices](https://github.com/futurice/android-best-practices)
+- [Coding Style](https://source.android.com/source/code-style.htm)
+- [Android Arsenal](http://android-arsenal.com)
+- [Dashboard OS Version](https://developer.android.com/about/dashboards/index.html)
+- [Chris Banes](http://chris.banes.xyz)
+
 ## Understand the project structure
+
 ## Exercises
 ## Exercises for Zoombies
