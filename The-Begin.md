@@ -1,3 +1,24 @@
-```java
-Log.d("Demo", "Hello World");
+<img src="http://developer.android.com/images/brand/Android_Robot_200.png" width="100" alt="http://developer.android.com/index.html"></img>
+
+## Know the tools
+
+You can use whatever you want if it follow google project guide: `app structure`, `gradle build system`.
+
+* It's recommended to use: [Android Studio](https://developer.android.com/sdk/index.html)
+
+I recommend to install [gradle 2.4](http://gradle.org). If you're using `OSX` you can achieve it via `homebrew`:
+
+```shell
+$ brew install gradle
 ```
+
+It's good because you can create external scripts from your project folder and native gradle is faster than the built in comes in project bootstrapping.
+
+### The SDK and Main Packages
+
+## Main external tools
+## The .gitignore file for Android projects
+## Main references for studying guidelines, tutorials and more
+## Understand the project structure
+## Exercises
+## Exercises for Zoombies
