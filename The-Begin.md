@@ -42,6 +42,10 @@ I want to follow my app crashes and fix them as soon as possible and deploy alfa
 
 [Crashlytics - Fabric](https://fabric.io)
 
+I want to test my app fasten!
+
+[Genymotion](https://www.genymotion.com)
+
 ## The `.gitignore` file for Android projects
 
 ```
@@ -162,4 +166,12 @@ com.company.project
 From [Android Best Practices](https://github.com/futurice/android-best-practices)
 
 ## Exercises
+
+1. Install Android Studio and SDK
+2. Try to create a default empty project with blank screen
+3. Build and run exercise `2`!
+
 ## Exercises for Zoombies
+
+1. Run the exercise `2` into your device
+2. Run the exercise `2` into Genymotion Simulator
