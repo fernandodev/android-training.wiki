@@ -126,5 +126,40 @@ It's a good practice to ignore **IDE dirs and files** and everything that can be
 
 ## Understand the project structure
 
+
+```
+MyProject
+├─ some-internal-library
+├─ app
+│  ├─ libs
+│  ├─ src
+│  │  ├─ androidTest
+│  │  │  └─ java
+│  │  │     └─ com/company/project
+│  │  └─ main
+│  │     ├─ java
+│  │     │  └─ com/company/project (com.company.project)
+│  │     ├─ res
+│  │     └─ AndroidManifest.xml
+│  ├─ build.gradle
+│  └─ proguard-rules.pro
+├─ build.gradle
+└─ settings.gradle
+
+com.futurice.project
+├─ network
+├─ models
+├─ managers
+├─ utils
+├─ fragments
+└─ views
+   ├─ adapters
+   ├─ actionbar
+   ├─ widgets
+   └─ notifications
+```
+
+From [Android Best Practices](https://github.com/futurice/android-best-practices)
+
 ## Exercises
 ## Exercises for Zoombies
