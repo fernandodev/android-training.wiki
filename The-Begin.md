@@ -146,7 +146,7 @@ MyProject
 ├─ build.gradle
 └─ settings.gradle
 
-com.futurice.project
+com.company.project
 ├─ network
 ├─ models
 ├─ managers
