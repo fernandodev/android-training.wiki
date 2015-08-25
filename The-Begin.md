@@ -29,6 +29,19 @@ Install all extra Packages
 ![](https://raw.githubusercontent.com/fernandodev/android-training/master/images/1/3.png)
 
 ## Main external tools
+
+Which API version to choose for my project?
+
+[Android Dashboard](https://developer.android.com/about/dashboards/index.html)
+
+I have some assets but there are too much detail to handle with them (dpi, resolution, ... )
+
+[Android Assets Tool](https://romannurik.github.io/AndroidAssetStudio/)
+
+I want to follow my app crashes and fix them as soon as possible and deploy alfa/beta releases!
+
+[Crashlytics - Fabric](https://fabric.io)
+
 ## The .gitignore file for Android projects
 ## Main references for studying guidelines, tutorials and more
 ## Understand the project structure
