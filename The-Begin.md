@@ -16,6 +16,18 @@ It's good because you can create external scripts from your project folder and n
 
 ### The SDK and Main Packages
 
+Install the most recent SDK Tools, Build Tools and Platform-tools
+
+![](https://raw.githubusercontent.com/fernandodev/android-training/master/images/1/1.png)
+
+Install SDK Platform, Google APIs for versions `(API 23)` and `(API 16)`
+
+![](https://raw.githubusercontent.com/fernandodev/android-training/master/images/1/2.png)
+
+Install all extra Packages
+
+![](https://raw.githubusercontent.com/fernandodev/android-training/master/images/1/3.png)
+
 ## Main external tools
 ## The .gitignore file for Android projects
 ## Main references for studying guidelines, tutorials and more
