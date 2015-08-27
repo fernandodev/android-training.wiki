@@ -100,6 +100,34 @@ Do you see it? `attachBaseContext` is called before `onCreate` method. So for su
 So what did learned about custom applications?
 
 ## What is an activity?
+
+> An Activity is an application component that provides a screen with which users can interact in order to do something (https://developer.android.com/guide/components/activities.html)
+
+See an activity as a small piece of application. It's a complex component that must be used to handle other small ui components such as `Fragments`.
+
+The most important thing to know about activities are
+
+![](https://developer.android.com/images/activity_lifecycle.png)
+
+Whom to extend? Nowadays from `android.support.v7.app.AppCompatActivity`. You must include `compile 'com.android.support:appcompat-v7:+'` in your `build.gradle` file.
+
+```java
+public class MyActivity extends AppCompatActivity {
+}
+```
+
+`AppCompatActivity` adds support to the new ui components from `Lollipop` such as toolbar. Actually you must prefer to use `AppCompat` that improves more compatibility. (See as abandon the old `actionbar` way)
+
+And finally, understanding [ui thread cycle](https://developer.android.com/reference/android/app/Activity.html#runOnUiThread(java.lang.Runnable)) to avoid common mistakes
+
+`public final void runOnUiThread (Runnable action)`
+
+As documentation says
+
+> Runs the specified action on the UI thread. If the current thread is the UI thread, then the action is executed immediately. If the current thread is not the UI thread, the action is posted to the event queue of the UI thread.
+
+So code are as part of ui updating must be executed on ui thread. (Else it just cannot showed or worst crashing the app)
+
 ## Fragments?
 ## Views
 ## The Android Manifest file
