@@ -2,7 +2,7 @@
 
 ## Know the tools
 
-You can use whatever you want if it follow google project guide: `app structure`, `gradle build system`.
+You can use whatever you want if it follows google project guide: `app structure`, `gradle build system`.
 
 * It's recommended to use: [Android Studio](https://developer.android.com/sdk/index.html)
 
@@ -42,7 +42,7 @@ I want to follow my app crashes and fix them as soon as possible and deploy alfa
 
 [Crashlytics - Fabric](https://fabric.io)
 
-I want to test my app fasten!
+I want to test my app as fast as I can!
 
 [Genymotion](https://www.genymotion.com)
 
