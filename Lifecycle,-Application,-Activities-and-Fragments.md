@@ -129,6 +129,23 @@ As documentation says
 So code are as part of ui updating must be executed on ui thread. (Else it just cannot showed or worst crashing the app)
 
 ## Fragments?
+
+Fragments must be used for UI handling. But what is it? They are a small portion of an activity. So they can't exist independently.
+
+So the point is basically use activity to handle a few fragments from that app context (Don't misunderstand with `android.app.Context` :P)
+
+### Lifecycle
+
+Fragments have similar lifecycle with Activity but see `onAttach` ... TODO
+
+![](http://developer.android.com/images/fragment_lifecycle.png)
+
+the most known example is the `Drawer` menu, but for studying purposes I'll skip it and show a simple sample:
+
+### Fragment Sample
+
+For more information, you should read: [Fragments Guide](https://github.com/codepath/android_guides/wiki/Creating-and-Using-Fragments)
+
 ## Views
 ## The Android Manifest file
 ## Exercises
