@@ -95,7 +95,7 @@ public class MyApplication extends Application {
 }
 ```
 
-Do you see it? `attachBaseContext` is called before `onCreate` method. So to support multidex library you need to _install_ it _asap_.
+Do you see it? `attachBaseContext` is called before `onCreate` method. So for supporting multidex library you need to _install_ it _asap_.
 
 So what did learned about custom applications?
 
