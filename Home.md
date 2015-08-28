@@ -2,13 +2,13 @@
 
 In this course you will learn about:
 
-## The begin
+## The beginning
 
-1. Know the tools
+1. Knowing the tools
 2. Main external tools
 3. The `.gitignore` file for Android projects
 4. Main references for studying guidelines, tutorials and more
-5. Understand the project structure
+5. Understanding the project structure
 6. Exercises
 7. Exercises for Zoombies
 
