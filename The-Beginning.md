@@ -128,7 +128,7 @@ It's a good practice to ignore **IDE dirs and files** and everything that can be
 - [Dashboard OS Version](https://developer.android.com/about/dashboards/index.html)
 - [Chris Banes](http://chris.banes.xyz)
 
-## Understand the project structure
+## Understanding the project structure
 
 
 ```
