@@ -205,7 +205,10 @@ public class HelloFragment extends Fragment {
 }
 ```
 
-* For more information, you should read: [Fragments Guide](https://github.com/codepath/android_guides/wiki/Creating-and-Using-Fragments)
+* For more information, you should read: 
+
+[Fragments Guide](https://github.com/codepath/android_guides/wiki/Creating-and-Using-Fragments)
+[Fragment Doc](http://developer.android.com/guide/components/fragments.html)
 
 ## Views
 ## The Android Manifest file
