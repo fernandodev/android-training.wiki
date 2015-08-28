@@ -1,6 +1,6 @@
 <img src="http://developer.android.com/images/brand/Android_Robot_200.png" width="100" alt="http://developer.android.com/index.html"></img>
 
-## Know the tools
+## Knowing the tools
 
 You can use whatever you want if it follows google project guide: `app structure`, `gradle build system`.
 
