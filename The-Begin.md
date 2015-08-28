@@ -171,11 +171,11 @@ For Android Studio I recommend some default configurations:
 
 Tabs size by `2` (better reading in remote repositories such as Github, Bitbucket and improve readability)
 
-![](https://raw.githubusercontent.com/fernandodev/android-training/master/images/2/1.png)
+![](https://github.com/fernandodev/android-training/raw/master/images/2/1.png)
 
 Import on the fly
 
-![](https://raw.githubusercontent.com/fernandodev/android-training/master/images/2/2.png)
+![](https://github.com/fernandodev/android-training/raw/master/images/2/2.png)
 
 ## Exercises
 
