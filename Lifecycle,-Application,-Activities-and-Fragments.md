@@ -144,7 +144,7 @@ The most known example is the `Drawer` menu, but for studying purposes I'll skip
 
 ### Fragment Sample
 
-See the [sample]()
+See the [sample](https://github.com/fernandodev/android-training/tree/master/samples/FragmentSample)
 
 Look that
 
