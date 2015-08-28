@@ -207,10 +207,71 @@ public class HelloFragment extends Fragment {
 
 * For more information, you should read: 
 
-[Fragments Guide](https://github.com/codepath/android_guides/wiki/Creating-and-Using-Fragments)
-[Fragment Doc](http://developer.android.com/guide/components/fragments.html)
+1. [Fragments Guide](https://github.com/codepath/android_guides/wiki/Creating-and-Using-Fragments)
+2. [Fragment Doc](http://developer.android.com/guide/components/fragments.html)
 
 ## Views
+
+First take a look on [Supporting Multiple Screens](http://developer.android.com/guide/practices/screens_support.html). 
+
+You create views in Android following containers concept. There are 2 basic layouts: 
+
+```java
+RelativeLayout
+LinearLayout
+```
+
+See [how to correct name your views (`layouts`) resources](https://github.com/futurice/android-best-practices#resources)
+
+Relative Layouts as the name suggests provides elements positioning in relation to another or to the view corners. If its you can create with a little freedom complex views.
+
+For Linear Layouts the rule is basically positioning views following an orientation: (`vertical`, `horizontal`).
+
+You are free to couple and add sublayouts (containers of containers).
+
+See that sample:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:orientation="vertical"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent">
+
+  <TextView
+      android:id="@+id/message"
+      android:textSize="32sp"
+      android:textStyle="bold"
+      android:gravity="center"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"/>
+</LinearLayout>
+```
+
+* `android:id` provide an unique identification for each view in layout (So you can retrieve the references from your Java code such as Activities of Fragments)
+* `android:layout_width`, `android:layout_height` define width and height (can be absolute or relative, but avoid when possible absolute values).
+
+And finally you can reuse with some comfort your layouts:
+
+1. `layout_title.xml`
+2. `fragment_main_menu.xml`
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:orientation="vertical"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent">
+
+  <include layout="@layout/layout_title"/>
+</LinearLayout>
+```
+
+### Accessing Views
+
+```java
+```
+
 ## The Android Manifest file
 ## Exercises
 ## Exercises for Zoombies
