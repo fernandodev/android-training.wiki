@@ -136,15 +136,76 @@ So the point is basically use activity to handle a few fragments from that app c
 
 ### Lifecycle
 
-Fragments have similar lifecycle with Activity but see `onAttach` ... TODO
+Fragments have similar lifecycle with Activity. They start during `onAttach` and ends the cycle with `onDetach`.
 
 ![](http://developer.android.com/images/fragment_lifecycle.png)
 
-the most known example is the `Drawer` menu, but for studying purposes I'll skip it and show a simple sample:
+The most known example is the `Drawer` menu, but for studying purposes I'll skip it and show a simple sample:
 
 ### Fragment Sample
 
-For more information, you should read: [Fragments Guide](https://github.com/codepath/android_guides/wiki/Creating-and-Using-Fragments)
+See the [sample]()
+
+Look that
+
+```java
+  @Override
+  protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    setContentView(R.layout.activity_main);
+    container = findViewById(R.id.container);
+
+    getSupportFragmentManager().beginTransaction()
+        .replace(R.id.container, HelloFragment.newInstance("Hello World"))
+        .commit();
+  }
+```
+
+The main point is how to attach a fragment to Activity. First there are two options for Fragment, one from current SDK version and second (the most appropriated form) from Support Library. So, the _FragmentManager_ handles dynamically it. There are many types of transaction but for a while `replace` is the most important to understand.
+
+You mustn't instiate Fragments via Java constructors because they must be restored and once time instantiated you wouldn't recover initialisations from constructor. So the strategy is to use `Bundle` and create a custom instantiation method `newInstance`.
+
+```java
+public class HelloFragment extends Fragment {
+
+  TextView mMessage;
+
+  String message;
+
+  public static HelloFragment newInstance(String message) {
+
+    Bundle args = new Bundle();
+    args.putString("fragment.message", message);
+
+    HelloFragment fragment = new HelloFragment();
+    fragment.setArguments(args);
+
+    return fragment;
+  }
+
+  @Override
+  public void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    Bundle arguments = getArguments();
+    message = arguments.getString("fragment.message");
+  }
+
+  @Nullable
+  @Override
+  public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+    return inflater.inflate(R.layout.fragment_hello, container, false);
+  }
+
+  @Override
+  public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {
+    super.onViewCreated(view, savedInstanceState);
+    mMessage = (TextView) view.findViewById(R.id.message);
+    mMessage.setText(message);
+  }
+}
+```
+
+* For more information, you should read: [Fragments Guide](https://github.com/codepath/android_guides/wiki/Creating-and-Using-Fragments)
 
 ## Views
 ## The Android Manifest file
