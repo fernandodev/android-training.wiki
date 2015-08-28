@@ -269,8 +269,13 @@ And finally you can reuse with some comfort your layouts:
 
 ### Accessing Views
 
+After creating a view or *setting activity`s content* the unique way to retrieve view references from `xml` is to find them from their ids
+
 ```java
+TextView textView = (TextView) view.findViewById(R.id.message);
 ```
+
+
 
 ## The Android Manifest file
 ## Exercises
