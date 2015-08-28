@@ -279,6 +279,7 @@ Good reading:
 
 1. [Layouts](http://developer.android.com/guide/topics/ui/declaring-layout.html)
 2. [Layouts Guide](https://github.com/codepath/android_guides/wiki/Constructing-View-Layouts)
+3. [Material](https://www.google.com/design/spec/material-design/introduction.html)
 
 ## The Android Manifest file
 
@@ -342,4 +343,13 @@ The manifest file describes your application and what it needs to work fine.
 * [Android Manifest](http://developer.android.com/guide/topics/manifest/manifest-intro.html)
 
 ## Exercises
+
+1. Create an application and render the following view (see guideline):
+
+![](https://raw.githubusercontent.com/fernandodev/android-training/master/images/2/mockup_1.png)
+
+Use Activities, Fragments and do your best! (Pay attention to the colors scheme)
+
 ## Exercises for Zoombies
+
+2. C'mon, let's do it functional? Show the login view and retrieve username, password when user click on sign in button. You may show value in an alert or just `Log.v` it.
