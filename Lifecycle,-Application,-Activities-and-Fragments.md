@@ -275,8 +275,71 @@ After creating a view or *setting activity`s content* the unique way to retrieve
 TextView textView = (TextView) view.findViewById(R.id.message);
 ```
 
+Good reading:
 
+1. [Layouts](http://developer.android.com/guide/topics/ui/declaring-layout.html)
+2. [Layouts Guide](https://github.com/codepath/android_guides/wiki/Constructing-View-Layouts)
 
 ## The Android Manifest file
+
+The manifest file describes your application and what it needs to work fine.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest>
+
+    <uses-permission />
+    <permission />
+    <permission-tree />
+    <permission-group />
+    <instrumentation />
+    <uses-sdk />
+    <uses-configuration />  
+    <uses-feature />  
+    <supports-screens />  
+    <compatible-screens />  
+    <supports-gl-texture />  
+
+    <application>
+
+        <activity>
+            <intent-filter>
+                <action />
+                <category />
+                <data />
+            </intent-filter>
+            <meta-data />
+        </activity>
+
+        <activity-alias>
+            <intent-filter> . . . </intent-filter>
+            <meta-data />
+        </activity-alias>
+
+        <service>
+            <intent-filter> . . . </intent-filter>
+            <meta-data/>
+        </service>
+
+        <receiver>
+            <intent-filter> . . . </intent-filter>
+            <meta-data />
+        </receiver>
+
+        <provider>
+            <grant-uri-permission />
+            <meta-data />
+            <path-permission />
+        </provider>
+
+        <uses-library />
+
+    </application>
+
+</manifest>
+```
+* [Android Manifest](http://developer.android.com/guide/topics/manifest/manifest-intro.html)
+
 ## Exercises
 ## Exercises for Zoombies
