@@ -102,11 +102,28 @@ and
 app/build.gradle
 
 dependencies {
-  `compile project(':projects:some-internal-library')`
+  compile project(':projects:some-internal-library')
 }
 ```
 
-## When and how to use <file>.prorperties
+## When and how to use <file>.properties
+
+Properties are useful resource asset that provides some values to configure your app. Hosts, log levels, specifics non sensitive tokens. 
+
+ex.
+
+```
+config.properties
+
+host=http://fortes.com.br/
+schema_version=1 
+log_level=3
+```
+
+There is a nice library that read `.properties` files:
+
+[android-properties](android-properties)
+
 ## Why and how to use SharedPreferences
 ## Database overview and third party libs
 ## Exercises
