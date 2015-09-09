@@ -155,5 +155,6 @@ public class Storage {
 
   ...
 }
+```
 
 When you pass `Context.MODE_PRIVATE` the preferences file will be created in the `private` app zone.
