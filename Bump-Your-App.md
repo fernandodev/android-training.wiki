@@ -60,6 +60,7 @@ dependencies {
 ```
 
 Pay attention to:
+
 1. `multiDexEnabled true`. It's common to pass over 65k methods.
 2. Configure `lintOptions` (It can cancel your build)
 3. Sometypes files in libs can conflict between them, so with `packagingOptions` you can avoid unnecessary files.
