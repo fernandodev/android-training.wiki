@@ -125,6 +125,4 @@ There is a nice library that read `.properties` files:
 [android-properties](android-properties)
 
 ## Why and how to use SharedPreferences
-## Database overview and third party libs
-## Exercises
-## Exercises for Zoombies
+
