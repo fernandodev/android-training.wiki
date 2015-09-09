@@ -28,9 +28,6 @@ In this course you will learn about:
 2. Using internal libs
 3. When and how to use `<file>.prorperties`
 4. Why and how to use `SharedPreferences`
-5. Database overview and third party libs
-6. Exercises
-7. Exercises for Zoombies
 
 ## Just 4 Fun
 1. Building an Api Client
