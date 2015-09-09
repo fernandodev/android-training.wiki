@@ -70,6 +70,41 @@ Try to add some libs and use them in your project.
 
 ## Using internal libs
 
+Super simple!
+
+See the folder tree structure
+
+```
+MyProject
+├─ projetcs
+│  ├─ some-internal-library
+├─ app
+│  ├─ build.gradle
+│  └─ proguard-rules.pro
+├─ build.gradle
+└─ settings.gradle
+```
+
+So, pay attention and follow steps:
+
+1. `settings.gradle` will include all modules that gradle needs to include and build
+2. `app/build.gradle` will include all internal modules
+
+```
+settings.gradle
+
+include ':app', ':projects:some-internal-library'
+```
+
+and
+
+```
+app/build.gradle
+
+dependencies {
+  `compile project(':projects:some-internal-library')`
+}
+```
 
 ## When and how to use <file>.prorperties
 ## Why and how to use SharedPreferences
