@@ -126,3 +126,34 @@ There is a nice library that read `.properties` files:
 
 ## Why and how to use SharedPreferences
 
+`SharedPreferences` is simple way to persist some user data in Android. Think it as a preferences cache. The main objective is to preserve state of some variables. Like settings.
+
+You can create many `SharedPreferences`. Each one creates an xml file that stores key-value entry. 
+
+Simple sample:
+
+```java
+public class Storage {
+  public static final String PREFS_NAME = "USER_PREFS";
+  public static final String PREFS_CACHED_NAME = "USER_CACHED_PREFS";
+
+  Context mContext;
+
+  private SharedPreferences settings;  //Must persist for each user
+  private SharedPreferences cached;    //Must erased after changing user
+
+  public Storage(Context context) {
+    mContext = context;
+    settings = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE);
+    cached = context.getSharedPreferences(PREFS_CACHED_NAME, Context.MODE_PRIVATE);
+  }
+
+  public void removeUserPrefs() {
+    cached.edit().clear().commit();
+    settings.edit().clear().commit();
+  }
+
+  ...
+}
+
+When you pass `Context.MODE_PRIVATE` the preferences file will be created in the `private` app zone.
